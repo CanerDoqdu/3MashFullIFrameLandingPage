@@ -207,6 +207,12 @@ input:focus-visible {
   color: #fff;
 }
 
+.seg button[data-mode="lab"].on {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+}
+
 .sl {
   padding: 13px 22px 4px;
 }
@@ -327,10 +333,6 @@ input[type="range"]::-moz-range-thumb {
   color: var(--lime-ink);
   text-decoration: none;
   border-bottom: 1.5px solid var(--lime);
-}
-
-.calclink:hover {
-  border-color: var(--lime-ink);
 }
 
 @media (min-width: 1440px) {

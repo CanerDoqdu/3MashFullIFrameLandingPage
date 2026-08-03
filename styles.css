@@ -314,6 +314,12 @@ input[type="range"]::-moz-range-thumb {
   letter-spacing: -0.02em;
 }
 
+.calc .tot .v.is-target-band {
+  font-size: clamp(16px, 5vw, 23px);
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
 .calc .fine {
   padding: 11px 22px 16px;
   font-size: 11.5px;

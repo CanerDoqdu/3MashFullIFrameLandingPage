@@ -25,7 +25,10 @@ function calc() {
   $("vCost").textContent = fmt(rCost.value);
   $("oNow").textContent = `−${fmt(now)}`;
   $("oT").textContent = `−${fmt(Math.min(now, target))}`;
-  $("oSave").textContent = rRpt.value <= 3 ? "Zaten hedef banttasınız 👏" : `+${fmt(save)}`;
+  const savingsOutput = $("oSave");
+  const isTargetBand = rRpt.value <= 3;
+  savingsOutput.textContent = isTargetBand ? "Zaten hedef banttasınız 👏" : `+${fmt(save)}`;
+  savingsOutput.classList.toggle("is-target-band", isTargetBand);
 
   [rWork, rRpt, rCost].forEach(paint);
 }

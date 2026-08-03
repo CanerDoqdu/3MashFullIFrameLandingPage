@@ -7,7 +7,7 @@
   <meta name="description" content="Dental üretim iş akışınız için yıllık kayıp ve tasarruf potansiyeli hesaplayıcısı.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,65 +34,37 @@
         <a class="consultation-button" href="https://3mash.com/pages/iletisim">Uzmana Danış</a>
       </section>
 
-      <aside class="calculator" id="hesap" aria-label="Tasarruf hesaplayıcı">
-        <div class="calculator-header">
-          <span>TASARRUF HESAPLAYICI</span>
-          <span class="estimate-badge">TAHMİNİ</span>
-        </div>
-
-        <div class="mode-switch" id="modeSwitch" aria-label="İşletme tipi">
-          <button class="is-active" type="button" data-mode="clinic" aria-pressed="true">Klinik</button>
-          <button type="button" data-mode="lab" aria-pressed="false">Laboratuvar</button>
-        </div>
-
-        <div class="slider-field">
-          <div class="slider-label">
-            <label for="workRange" id="workLabel">Aylık restoratif vaka</label>
-            <strong id="workValue">120</strong>
+      <div class="calculator-source r" id="hesap">
+        <div class="calc">
+          <div class="h"><span class="micro">TASARRUF HESAPLAYICI</span><span class="est">TAHMİNİ</span></div>
+          <div class="seg" id="segMode">
+            <button class="on" data-mode="klinik">Klinik</button>
+            <button data-mode="lab">Laboratuvar</button>
           </div>
-          <input id="workRange" type="range" min="20" max="500" step="10" value="120">
-        </div>
-
-        <div class="slider-field">
-          <div class="slider-label">
-            <label for="repeatRange">Mevcut tekrar oranınız (RPT)</label>
-            <strong id="repeatValue">%10</strong>
+          <div class="sl">
+            <div class="lab"><span id="lWork">Aylık restoratif vaka</span><b id="vWork">120</b></div>
+            <input type="range" id="rWork" min="20" max="500" step="10" value="120">
           </div>
-          <input id="repeatRange" type="range" min="1" max="20" step="1" value="10">
-        </div>
-
-        <div class="slider-field slider-field-cost">
-          <div class="slider-label">
-            <label for="costRange">Bir tekrarın size maliyeti</label>
-            <strong id="costValue">$500</strong>
+          <div class="sl">
+            <div class="lab"><span>Mevcut tekrar oranınız (RPT)</span><b id="vRpt">%10</b></div>
+            <input type="range" id="rRpt" min="1" max="20" step="1" value="10">
           </div>
-          <input id="costRange" type="range" min="100" max="1500" step="25" value="500">
-          <a class="cost-detail" href="#calculator-note">Bu maliyet nelerden oluşuyor? Kalem kalem hesaplayın →</a>
-        </div>
-
-        <div class="calculator-results">
-          <div class="result-row">
-            <span>Tahmini yıllık kayıp <small>· mevcut oranla</small></span>
-            <strong class="loss" id="currentLoss">−$72.000</strong>
+          <div class="sl">
+            <div class="lab"><span>Bir tekrarın size maliyeti</span><b id="vCost">$500</b></div>
+            <input type="range" id="rCost" min="100" max="1500" step="25" value="500">
+            <a class="calclink" href="#hesap">Bu maliyet nelerden oluşuyor? Kalem kalem hesaplayın →</a>
           </div>
-          <div class="result-row">
-            <span>Hedef oranla <small>· ≤%3, 3mash desteğiyle</small></span>
-            <strong id="targetLoss">−$21.600</strong>
+          <div class="out">
+            <div class="row"><span>Tahmini yıllık kayıp <i>· mevcut oranla</i></span><b class="red" id="oNow">−$72.000</b></div>
+            <div class="row"><span>Hedef oranla <i>· ≤%3, 3mash desteğiyle</i></span><b id="oT">−$21.600</b></div>
           </div>
+          <div class="tot">
+            <div class="micro">YILLIK TASARRUF POTANSİYELİNİZ</div>
+            <div class="v" id="oSave">+$50.400</div>
+          </div>
+          <div class="fine">Basitleştirilmiş bir tahmindir; sonuçlar iş akışınıza göre değişir. Kesin analiz için <a href="https://wa.me/905314326577?text=Merhaba%2C%20%C3%BCcretsiz%20dan%C4%B1%C5%9Fmanl%C4%B1k%20almak%20istiyorum">ücretsiz danışmanlık</a> alın.</div>
         </div>
-
-        <div class="savings-total" aria-live="polite">
-          <span>YILLIK TASARRUF POTANSİYELİNİZ</span>
-          <strong id="savingsValue">+$50.400</strong>
-        </div>
-
-        <p class="calculator-note" id="calculator-note">
-          Basitleştirilmiş bir tahmindir; sonuçlar iş akışınıza göre değişir.
-          Kesin analiz için
-          <a href="https://wa.me/905314326577?text=Merhaba%2C%20%C3%BCcretsiz%20dan%C4%B1%C5%9Fmanl%C4%B1k%20almak%20istiyorum">ücretsiz danışmanlık</a>
-          alın.
-        </p>
-      </aside>
+      </div>
     </div>
   </main>
 

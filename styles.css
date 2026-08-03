@@ -311,6 +311,42 @@ input[type="range"]::-moz-range-thumb {
   color: #3e4d10;
 }
 
+@media (min-width: 1440px) {
+  .hero-only {
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    padding-inline: clamp(32px, 3.4375vw, 55px);
+  }
+
+  .hero-grid {
+    width: min(100%, 1490px);
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: clamp(110px, 8vw, 160px);
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 711px;
+    flex: 0 1 711px;
+  }
+
+  .hero-copy h1,
+  .hero-copy > p:not(.hero-tags) {
+    max-width: 711px;
+  }
+
+  .calculator {
+    width: 395px;
+    max-width: 395px;
+    flex: 0 0 395px;
+    justify-self: auto;
+  }
+}
+
 @media (max-width: 980px) {
   .hero-only {
     align-items: flex-start;

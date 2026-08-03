@@ -1,31 +1,308 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>3Mash Full IFrame Landing Page</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="page-shell">
-      <section class="hero">
-        <p class="eyebrow">3MASH</p>
-        <h1>Full IFrame Landing Page</h1>
-        <p class="description">
-          Bu alan iframe tabanlı landing page içeriği için placeholder olarak
-          hazırlanmıştır.
-        </p>
-      </section>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3mash — Dental 3D baskıda her baskıda güven</title>
+  <meta name="description" content="3mash; yazıcı, reçine ve kürlemeyi birlikte kalibre eden entegre dental 3D baskı ekosistemidir.">
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 2 L88 24 V76 L50 98 L12 76 V24 Z" fill="%2322221E"/><g fill="none" stroke="%23C7F136" stroke-width="9"><circle cx="37" cy="50" r="15"/><circle cx="63" cy="50" r="15"/></g></svg>'>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="landing">
+<!-- ============ HERO ============ -->
+<div class="hero" id="sorun">
+  <div class="wrap">
+    <div class="top">
+      <div class="l">
+        <div class="micro"><span class="dot"></span> DENTAL ÜRETİMİN GÖRÜNMEZ FATURASI</div>
+        <h1>Kliniğiniz her yıl <span class="money" id="heroLoss">$72.000</span> sessizce kaybediyor olabilir. <span class="em">Farkında bile olmadan.</span></h1>
+        <p class="sub">Bu para reklama gitmiyor, yeni cihaza da gitmiyor. Hastanın ağzına <b>ilk seferde oturmayan işler</b> yüzünden, sessizce üretim maliyetine dönüşüyor. Yandaki değerleri <b>kendinize göre ayarlayın</b> — yukarıdaki rakam anında sizin kliniğinize göre güncellenir.</p>
+        <div class="cta">
+          <a class="btn lime" href="#sebep">Sebebini görün ↓</a>
+          <a class="btn line" href="https://wa.me/905314326577?text=Merhaba%2C%20%C3%BCcretsiz%20dan%C4%B1%C5%9Fmanl%C4%B1k%20almak%20istiyorum">Ücretsiz danışmanlık</a>
+          <span class="hint">Bağlayıcılık yok · 20 dk</span>
+        </div>
+      </div>
+      <div class="r" id="hesap">
+        <div class="calc">
+          <div class="h"><span class="micro">TASARRUF HESAPLAYICI</span><span class="est">TAHMİNİ</span></div>
+          <div class="seg" id="segMode">
+            <button class="on" data-mode="klinik">Klinik</button>
+            <button data-mode="lab">Laboratuvar</button>
+          </div>
+          <div class="sl">
+            <div class="lab"><span id="lWork">Aylık restoratif vaka</span><b id="vWork">120</b></div>
+            <input type="range" id="rWork" min="20" max="500" step="10" value="120">
+          </div>
+          <div class="sl">
+            <div class="lab"><span>Mevcut tekrar oranınız (RPT)</span><b id="vRpt">%10</b></div>
+            <input type="range" id="rRpt" min="1" max="20" step="1" value="10">
+          </div>
+          <div class="sl">
+            <div class="lab"><span>Bir tekrarın size maliyeti</span><b id="vCost">$500</b></div>
+            <input type="range" id="rCost" min="100" max="1500" step="25" value="500">
+            <a class="calclink" href="#hesap">Bu maliyet nelerden oluşuyor? Kalem kalem hesaplayın →</a>
+          </div>
+          <div class="out">
+            <div class="row"><span>Tahmini yıllık kayıp <i>· mevcut oranla</i></span><b class="red" id="oNow">−$72.000</b></div>
+            <div class="row"><span>Hedef oranla <i>· ≤%3, 3mash desteğiyle</i></span><b id="oT">−$21.600</b></div>
+          </div>
+          <div class="tot">
+            <div class="micro">YILLIK TASARRUF POTANSİYELİNİZ</div>
+            <div class="v" id="oSave">+$50.400</div>
+          </div>
+          <div class="fine">Basitleştirilmiş bir tahmindir; sonuçlar iş akışınıza göre değişir. Kesin analiz için <a href="https://wa.me/905314326577?text=Merhaba%2C%20%C3%BCcretsiz%20dan%C4%B1%C5%9Fmanl%C4%B1k%20almak%20istiyorum">ücretsiz danışmanlık</a> alın.</div>
+        </div>
+      </div>
+    </div>
+    <div class="specs">
+      <div><div class="v">±20<em>µm</em></div><div class="l">her baskıda boyutsal hassasiyet — insan saç telinin yarısı</div></div>
+      <div><div class="v">≤%3</div><div class="l">3mash müşterilerinde tekrarlanan iş oranı (%7–12'den)</div></div>
+      <div><div class="v">&lt;6 <em>ay</em></div><div class="l">yatırımın kendini geri ödeme potansiyeli</div></div>
+      <div><div class="v">580<em>+</em></div><div class="l">dental lab &amp; klinik bu sistemle üretiyor</div></div>
+    </div>
+  </div>
+</div>
 
-      <section class="iframe-card" aria-label="Iframe önizleme alanı">
-        <iframe
-          title="3Mash iframe placeholder"
-          src="about:blank"
-          loading="lazy"
-        ></iframe>
-      </section>
-    </main>
+<!-- ============ 02 SEBEP ============ -->
+<section id="sebep">
+  <div class="wrap">
+    <div class="idx"><span class="n">02</span><span class="t">Sorunun Kaynağı</span><span class="ln"></span></div>
+    <div class="shead">
+      <h2>Kaybın görünmeyen sebebi: <span class="em">ölçüsel hassasiyet.</span></h2>
+      <div class="side">Diş hekimliği dijitalleşti; herkes benzer cihazlara erişiyor. Asıl fark, ürettiğiniz işin <b>ilk seferde</b> oturup oturmadığı.</div>
+    </div>
+    <div class="duo">
+      <div class="dcard bad">
+        <div class="k">Piyasada yaygın kurulum</div>
+        <div class="v">250–500µm</div>
+        <div class="d">Yanlış parametre, reçine uyumsuzluğu ve eksik kalibrasyonla sapma <b>güvenli sınırın 2–5 katına</b> çıkar. Tekrar oranı yükselir (bazı pratiklerde <b>%42'ye</b>) → yüksek hacimli bir işletmede yılda <b>−$126K'ya varan</b> kayıp.</div>
+      </div>
+      <div class="dcard good">
+        <div class="k">3mash ekosistemiyle</div>
+        <div class="v">±20µm</div>
+        <div class="d">Yazıcı, reçine ve kürleme <b>birlikte kalibre</b> edildiğinde: her baskıda tekrar edilebilir hassasiyet → <b>≤%3 remake</b> → yılda <b>$72–162K'ya varan</b> tasarruf potansiyeli.</div>
+      </div>
+    </div>
+    <div class="hairnote">
+      <svg width="46" height="22" viewBox="0 0 46 22" fill="none"><path d="M2 16 C14 14 30 6 44 8" stroke="#0E0E0C" stroke-width="2.4" stroke-linecap="round"/><path d="M22 11 l2.6 -3.4" stroke="#E2492F" stroke-width="2" stroke-linecap="round"/></svg>
+      <p><b>Ölçek için:</b> bir insan saç teli ~70 µm. Piyasadaki sapma saç telinin <b>5 katına</b> çıkabiliyor; biz saç telinin <b>yarısında</b> çalışıyoruz — ve bunu tek seferlik değil, <b>her baskıda</b> taahhüt ediyoruz.</p>
+    </div>
+    <p style="font-size:12px;color:var(--mut);margin-top:18px;line-height:1.7;max-width:820px">Bilimsel dayanak: full-arch model doğruluğu sistemden sisteme <b style="color:var(--ink);font-weight:600">3–190 µm</b> arasında değişiyor (Etemad-Shahidi ve ark., <a href="https://doi.org/10.3390/jcm9103357" target="_blank" rel="noopener" style="color:var(--lime-ink)">J Clin Med 2020</a>); SLA/DLP/PolyJet en doğru teknolojiler (Németh ve ark., <a href="https://doi.org/10.1016/j.jdent.2023.104532" target="_blank" rel="noopener" style="color:var(--lime-ink)">J Dentistry 2023</a>). Tekrar oranı ve sebepleri: <a href="https://doi.org/10.1111/jopr.12995" target="_blank" rel="noopener" style="color:var(--lime-ink)">McCracken ve ark., J Prosthodont 2019</a>.</p>
+  </div>
+</section>
 
-    <script src="script.js"></script>
-  </body>
+<!-- ============ 03 ÇÖZÜM ============ -->
+<section id="cozum" style="padding-top:0">
+  <div class="wrap">
+    <div class="idx"><span class="n">03</span><span class="t">Çözüm · Üretim Ekosistemi</span><span class="ln"></span></div>
+    <div class="shead">
+      <h2>Hassasiyet cihazdan çıkmaz; <span class="em">uyumdan çıkar.</span></h2>
+      <div class="side">Kuronun oturması üç şeyin senkronuna bağlı: <b>yazıcı, reçine, kürleme.</b> Biz üçünü birlikte kalibre edip saha birikimiyle teslim ediyoruz — elinizdeki başka marka cihaza bile.</div>
+    </div>
+    <div class="prods">
+      <div class="prod">
+        <div class="ph"><span class="tag">PROFESYONEL</span>
+          <svg viewBox="0 0 110 110" fill="none" stroke="#0E0E0C" stroke-width="2.6" stroke-linecap="round"><rect x="24" y="10" width="62" height="82" rx="9"/><rect x="38" y="24" width="34" height="26" rx="3" stroke="#E2492F"/><line x1="38" y1="66" x2="72" y2="66"/><line x1="55" y1="50" x2="55" y2="66" stroke="#E2492F"/><rect x="32" y="76" width="46" height="8" rx="4"/></svg>
+        </div>
+        <div class="bd">
+          <h3>MASH P1D</h3>
+          <div class="ds">Malzemeye göre tasarlanmış optik sistemle <b>profesyonel DLP</b> üretim. Yüksek hacimli lab ve kliniklerin motoru.</div>
+          <div class="spectbl">
+            <div><span>Işık kaynağı</span><b>385 nm DLP</b></div>
+            <div><span>Hassasiyet</span><b>±20 µm</b></div>
+            <div><span>Karakter</span><b>Tekrar edilebilirlik</b></div>
+          </div>
+          <a class="go" href="https://3mash.com/3d-yazicilar">İncele <span>→</span></a>
+        </div>
+      </div>
+      <div class="prod">
+        <div class="ph"><span class="tag">GİRİŞ SEGMENTİ</span>
+          <svg viewBox="0 0 110 110" fill="none" stroke="#0E0E0C" stroke-width="2.6" stroke-linecap="round"><rect x="26" y="16" width="58" height="72" rx="9"/><rect x="38" y="30" width="34" height="22" rx="3" stroke="#E2492F"/><circle cx="55" cy="70" r="8" stroke="#E2492F"/></svg>
+        </div>
+        <div class="bd">
+          <h3>MASH P16L</h3>
+          <div class="ds">Dijitale yeni geçenler için <b>3mash revizyonlu</b> LCD yazıcı. Aynı parametre desteği, aynı teknik ekip.</div>
+          <div class="spectbl">
+            <div><span>Teknoloji</span><b>LCD · revize</b></div>
+            <div><span>Rol</span><b>Ekosisteme giriş</b></div>
+            <div><span>Destek</span><b>Kurulum + eğitim</b></div>
+          </div>
+          <a class="go" href="https://3mash.com/3d-yazicilar">İncele <span>→</span></a>
+        </div>
+      </div>
+      <div class="prod">
+        <div class="ph"><span class="tag">RESMİ DİSTRİBÜTÖR</span>
+          <svg viewBox="0 0 110 110" fill="none" stroke="#0E0E0C" stroke-width="2.6" stroke-linecap="round"><path d="M42 14h26v12l8 10v50a8 8 0 0 1-8 8H42a8 8 0 0 1-8-8V36l8-10V14z"/><line x1="42" y1="14" x2="68" y2="14"/><line x1="34" y1="56" x2="76" y2="56" stroke="#E2492F"/><line x1="34" y1="70" x2="76" y2="70" stroke="#E2492F"/></svg>
+        </div>
+        <div class="bd">
+          <h3>CRS Reçineler</h3>
+          <div class="ds"><b>CE Class IIa</b> biyouyumlu &amp; model reçineleri; cihazınızın parametreleriyle <b>birlikte kalibre edilmiş</b> teslim edilir.</div>
+          <div class="spectbl">
+            <div><span>Sertifika</span><b>CE Class IIa</b></div>
+            <div><span>Uygulama</span><b>Model · geçici · splint · guide</b></div>
+            <div><span>Uyum</span><b>Marka bağımsız</b></div>
+          </div>
+          <a class="go" href="https://3mash.com/dental-3d-yazici-recineleri">İncele <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 KÜRLEME ============ -->
+<section class="darksec" id="kurleme">
+  <div class="wrap">
+    <div class="idx"><span class="n">04</span><span class="t">Kritik Son Adım</span><span class="ln"></span></div>
+    <div class="shead">
+      <h2>Sadece yazıcı değil. Sonucu <span class="em" style="color:var(--lime)">kürleme</span> tamamlar.</h2>
+      <div class="side">Baskı, cihazdan çıktığında bitmemiştir. Yanlış kürlenen iş, <b style="color:#fff">doğru basılmış olsa bile</b> başarısız olur. İşte üç sebep:</div>
+    </div>
+    <div class="whygrid">
+      <div class="why"><div class="n">SEBEP 01</div><h4>Mekanik dayanım</h4><p>Eksik kürleme (undercure) kırılganlık demek — geçici kron ve köprülerin <b>sık kırılmasının</b> en yaygın görünmez sebebi.</p></div>
+      <div class="why"><div class="n">SEBEP 02</div><h4>Ölçüsel doğruluk</h4><p>Fazla kürleme (overcure) malzemeyi <b>çeker ve deforme eder</b>. Yazıcıda kazanılan ±20 µm, kürleme ünitesinde kaybedilir.</p></div>
+      <div class="why"><div class="n">SEBEP 03</div><h4>Biyouyumluluk &amp; renk</h4><p>Doğru dönüşüm derecesi <b>monomer salınımını</b> engeller; renk stabilitesi ve hasta güvenliği sağlar.</p></div>
+    </div>
+    <div class="prods two">
+      <div class="prod">
+        <div class="ph"><span class="tag" style="background:var(--lime);border-color:var(--lime)">DÜNYADA İLK · AKILLI</span>
+          <svg viewBox="0 0 110 110" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><rect x="16" y="18" width="78" height="74" rx="12"/><circle cx="55" cy="55" r="20" stroke="#C7F136"/><path d="M55 40v-8M70 55h8M55 70v8M40 55h-8" stroke="#C7F136"/><circle cx="82" cy="30" r="3" fill="#E2492F" stroke="none"/></svg>
+        </div>
+        <div class="bd">
+          <h3>MASH C4P — Akıllı Kürleme</h3>
+          <div class="ds">Reçineye göre süre, sıcaklık ve dalga boyunu <b>otomatik yöneten</b>, post-curing'i <b>kullanıcı hatasından arındıran</b> profesyonel cihaz. Her partide aynı sonuç.</div>
+          <div class="spectbl">
+            <div><span>Parametre yönetimi</span><b>Otomatik</b></div>
+            <div><span>Overcure / undercure</span><b>Elimine</b></div>
+          </div>
+          <a class="go" href="https://3mash.com/yikama-kurleme-cihazlari">İncele <span>→</span></a>
+        </div>
+      </div>
+      <div class="prod">
+        <div class="ph"><span class="tag">EKONOMİK</span>
+          <svg viewBox="0 0 110 110" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><rect x="22" y="24" width="66" height="62" rx="11"/><circle cx="55" cy="55" r="16" stroke="#C7F136"/><line x1="36" y1="94" x2="74" y2="94"/></svg>
+        </div>
+        <div class="bd">
+          <h3>MASH C1E — Ekonomik Kürleme</h3>
+          <div class="ds">Ekosisteme ilk adım için <b>güvenilir ve tutarlı</b> kürleme. P16L ile birlikte, dijital akışın eksiksiz başlangıç seti.</div>
+          <div class="spectbl">
+            <div><span>Rol</span><b>Giriş segmenti</b></div>
+            <div><span>Uyum</span><b>P16L + CRS ile set</b></div>
+          </div>
+          <a class="go" href="https://3mash.com/yikama-kurleme-cihazlari">İncele <span>→</span></a>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:13.5px;color:#a5a59a;margin-top:30px">Derine inmek isteyenlere, Mash Academy'den: <a class="alink" href="https://3mash.com/blog/dental-3d-baskida-overcure-ve-undercure-nedir-en-dogru-kurleme-icin-kapsamli-rehber">Overcure ve Undercure Nedir?</a> &nbsp;·&nbsp; <a class="alink" href="https://3mash.com/blog/dental-3d-baskida-dogru-dalga-boyu-secimi-385nm-mi-405nm-mi">385nm mi 405nm mi?</a></p>
+  </div>
+</section>
+
+<!-- ============ ROI ============ -->
+<div class="roiband">
+  <div class="wrap">
+    <div class="num"><span class="s">YATIRIMIN GERİ DÖNÜŞÜ</span><span class="b">&lt; 6 ay</span></div>
+    <p>3mash ekosistemine geçen bir klinik, yatırımını <b>6 aydan kısa sürede</b> geri kazanma potansiyeline sahip. Sonrasında bu verimlilik her yıl sürer: <b>yılda $72–162K'ya varan tasarruf potansiyeli.</b></p>
+    <a class="btn" href="#hesap">Kliniğiniz için hesaplayalım →</a>
+  </div>
+</div>
+
+<!-- ============ 05 EKOSİSTEM ============ -->
+<section>
+  <div class="wrap">
+    <div class="idx"><span class="n">05</span><span class="t">Uçtan Uca</span><span class="ln"></span></div>
+    <div class="shead">
+      <h2>Dijital akışın her parçası, <span class="em">tek çatı altında.</span></h2>
+      <div class="side">Cihaz satıp gitmiyoruz: doğru ürün için <b>danışmanlık</b>, sürdürülebilirlik için <b>Academy eğitimleri</b>, satış sonrasında teknisyen + mühendis <b>teknik destek.</b></div>
+    </div>
+    <div class="eco">
+      <a href="https://3mash.com/3d-yazicilar"><svg viewBox="0 0 40 40" fill="none" stroke="#0E0E0C" stroke-width="2.3"><rect x="9" y="4" width="22" height="30" rx="4"/><rect x="14" y="10" width="12" height="9" rx="1.5" stroke="#E2492F"/></svg>3D Yazıcılar</a>
+      <a href="https://3mash.com/dental-3d-yazici-recineleri"><svg viewBox="0 0 40 40" fill="none" stroke="#0E0E0C" stroke-width="2.3"><path d="M16 5h8v5l3 4v18a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3V14l3-4V5z"/><line x1="13" y1="22" x2="27" y2="22" stroke="#E2492F"/></svg>Dental Reçineler</a>
+      <a href="https://3mash.com/yikama-kurleme-cihazlari"><svg viewBox="0 0 40 40" fill="none" stroke="#0E0E0C" stroke-width="2.3"><rect x="7" y="8" width="26" height="25" rx="5"/><circle cx="20" cy="20" r="7" stroke="#E2492F"/></svg>Yıkama &amp; Kürleme</a>
+      <a href="https://3mash.com/masasustu-tarayicilar"><svg viewBox="0 0 40 40" fill="none" stroke="#0E0E0C" stroke-width="2.3"><rect x="7" y="7" width="26" height="18" rx="3"/><line x1="20" y1="25" x2="20" y2="31"/><line x1="13" y1="33" x2="27" y2="33" stroke="#E2492F"/></svg>Masaüstü Tarayıcılar</a>
+      <a href="https://3mash.com/zirkon-bloklar"><svg viewBox="0 0 40 40" fill="none" stroke="#0E0E0C" stroke-width="2.3"><circle cx="20" cy="20" r="13"/><circle cx="20" cy="20" r="5" stroke="#E2492F"/></svg>Zirkon Bloklar</a>
+      <a href="https://3mash.com/dental-firinlar"><svg viewBox="0 0 40 40" fill="none" stroke="#0E0E0C" stroke-width="2.3"><rect x="8" y="7" width="24" height="26" rx="4"/><path d="M14 26c1.5-3 4-3 6-6 2 3 4.5 3 6 6" stroke="#E2492F"/></svg>Dental Fırınlar</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 GÜVEN ============ -->
+<section id="guven" style="padding-top:0">
+  <div class="wrap">
+    <div class="idx"><span class="n">06</span><span class="t">Referanslar</span><span class="ln"></span></div>
+    <div class="shead">
+      <h2>Türkiye'nin en büyük lab'ları neden <span class="em">bizimle üretiyor?</span></h2>
+      <div class="side">Kısa cevap hep aynı: tutarlılık. <b>580+</b> dental laboratuvar ve klinik bu sistemle üretiyor, çünkü sonuç <b>her seferinde</b> aynı çıkıyor.</div>
+    </div>
+    <div class="tgrid" style="margin-top:42px">
+      <div class="tcard feat">
+        <div class="qm">&ldquo;</div>
+        <p>Profesyoneller mutlak başarı için profesyonellere güvenir. Ekipman seçimi, temini, eğitimi ve kullanımında Mash ile iş birliği yapıyoruz.</p>
+        <div class="twho"><div class="tav">Mİ</div><div><div class="tn">Mehmet İşlek</div><div class="tr">ATTELIA · Kurucu Başhekim — 22 yıldır gülümseme tasarlayan klinik</div></div></div>
+      </div>
+      <div class="tcard">
+        <div class="qm">&ldquo;</div>
+        <p>Yenilikçi ve yaratıcı. Donanım, yazılım ve malzemelerde uzun vadeli, başarılı bir iş birliği.</p>
+        <div class="twho"><div class="tav">BÖ</div><div><div class="tn">Berkan Öztaş</div><div class="tr">DENTEK · Genel Müd. Yard.</div></div></div>
+      </div>
+      <div class="tcard">
+        <div class="qm">&ldquo;</div>
+        <p>Sorunları biz daha yaşamadan çözmüşler. Her zaman aynı kalitede üretim — mükemmel sonuçlar.</p>
+        <div class="twho"><div class="tav">GP</div><div><div class="tn">Göksel Pişkin</div><div class="tr">MIKRO LAB · Kurucu Ortak</div></div></div>
+      </div>
+    </div>
+    <div class="tby">
+      <span class="lb">Güvenenler</span>
+      <img src="assets/trusted-logos.webp" alt="3MASH referansları">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 SSS (AEO) ============ -->
+<section id="sss" style="padding-top:0">
+  <div class="wrap">
+    <div class="idx"><span class="n">07</span><span class="t">Sık Sorulanlar</span><span class="ln"></span></div>
+    <div class="shead"><h2>Kısa, net cevaplar.</h2><div class="side">Diş hekimlerinin ve laboratuvarların en çok sorduğu sorular — dolambaçsız yanıtlarla.</div></div>
+    <div class="faq" style="margin-top:20px">
+      <div class="qa"><details open><summary>Dental 3D baskıda ölçüsel hassasiyet neden bu kadar önemli?<span class="pl">+</span></summary>
+        <div class="a">Çünkü bir restorasyonun ilk seferde oturması doğrudan ölçüsel hassasiyete bağlıdır. Ulusal ölçekli klinik verilerde kron tekrarlarının en sık sebepleri <b>proksimal uyumsuzluk, marjinal hatalar ve estetik başarısızlıktır</b> — üçü de birer hassasiyet problemidir. 3mash ekosistemi <b>±20 µm</b> boyutsal hassasiyeti, tek seferlik değil <b>her baskıda</b> tekrar edilebilir şekilde sağlar; bu da tekrar oranını ve gizli maliyeti düşürür.</div></details></div>
+      <div class="qa"><details><summary>Bir kron tekrarının (remake) maliyeti gerçekte ne kadar?<span class="pl">+</span></summary>
+        <div class="a">Tahminî olarak <b>~500 dolar</b> — ve bu tutarın büyük kısmı lab ücreti değil, <b>koltuk süresidir</b> (yeniden prep, ölçü ve yapıştırma randevusu). Klinik işletme gideri saatte ~$375 modellenir; tek bir tekrar bunun çoğunu tüketir. Kendi kalemlerinizle hesaplamak için <a href="#hesap">maliyet detay sayfamıza</a> bakabilirsiniz.</div></details></div>
+      <div class="qa"><details><summary>3D baskıda kürleme (post-curing) neden kritik?<span class="pl">+</span></summary>
+        <div class="a">Çünkü baskı, cihazdan çıktığında henüz bitmemiştir. Yetersiz kürleme (undercure) <b>kırılganlık</b>, fazla kürleme (overcure) ise <b>deformasyon</b> yaratır — yazıcıda kazandığınız hassasiyeti kürlemede kaybedebilirsiniz. 3mash'in akıllı kürleme cihazı parametreleri otomatik yönetir ve bu riski kullanıcı hatasından arındırır.</div></details></div>
+      <div class="qa"><details><summary>3mash yalnızca cihaz mı satıyor?<span class="pl">+</span></summary>
+        <div class="a">Hayır. 3mash entegre bir <b>üretim ekosistemi</b> sunar: yazıcı, reçine ve kürlemeyi birlikte kalibre eder; danışmanlık, Mash Academy eğitimleri ve <b>diş teknisyeni + mühendislerden</b> oluşan satış sonrası teknik destekle tüm süreçte yanınızda olur.</div></details></div>
+      <div class="qa"><details><summary>Elimdeki başka marka yazıcıyla çalışır mısınız?<span class="pl">+</span></summary>
+        <div class="a">Evet. Hem reçine hem yazıcı tarafında güçlü bir teknik birikime sahip olduğumuz için çözümlerimiz <b>marka bağımsızdır</b>; mevcut cihazınızın parametrelerini optimize ederek onu da aynı sonuca getirebiliriz.</div></details></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="final">
+  <div class="wrap">
+    <h2>Bu görünmez kaybı <span class="em">birlikte azaltalım.</span></h2>
+    <p>Mevcut iş akışınızı birlikte inceleyelim; kaybın nerede oluştuğunu birlikte görelim ve size uygun ekosistemi kuralım — <b>elinizdeki cihazlarla bile.</b></p>
+    <div class="cta">
+      <a class="btn lime" href="https://wa.me/905314326577?text=Merhaba%2C%20%C3%BCcretsiz%20dan%C4%B1%C5%9Fmanl%C4%B1k%20almak%20istiyorum">Uzmana danış — ücretsiz</a>
+      <a class="btn inv" href="https://3mash.com/academy">Mash Academy'yi keşfet</a>
+    </div>
+  </div>
+</section>
+  </main>
+  <script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Dental 3D baskıda ölçüsel hassasiyet neden önemli?","acceptedAnswer":{"@type":"Answer","text":"Bir restorasyonun ilk seferde oturması ölçüsel hassasiyete bağlıdır. Kron tekrarlarının en sık sebepleri proksimal uyumsuzluk, marjinal hatalar ve estetik başarısızlıktır. 3mash ±20 µm boyutsal hassasiyeti her baskıda tekrar edilebilir şekilde sağlayarak tekrar oranını ve gizli maliyeti düşürür."}},
+    {"@type":"Question","name":"Bir kron tekrarının (remake) maliyeti ne kadardır?","acceptedAnswer":{"@type":"Answer","text":"Tahminî olarak yaklaşık 500 dolardır ve bu tutarın büyük kısmı lab ücreti değil koltuk süresidir (yeniden prep, ölçü ve yapıştırma). Klinik işletme gideri saatte yaklaşık 375 dolar modellenir; tek bir tekrar bunun çoğunu tüketir."}},
+    {"@type":"Question","name":"3D baskıda kürleme (post-curing) neden kritiktir?","acceptedAnswer":{"@type":"Answer","text":"Baskı cihazdan çıktığında henüz bitmemiştir. Yetersiz kürleme kırılganlık, fazla kürleme deformasyon yaratır. 3mash akıllı kürleme cihazı parametreleri otomatik yöneterek bu riski kullanıcı hatasından arındırır."}},
+    {"@type":"Question","name":"3mash yalnızca cihaz mı satıyor?","acceptedAnswer":{"@type":"Answer","text":"Hayır. 3mash yazıcı, reçine ve kürlemeyi birlikte kalibre eden entegre bir üretim ekosistemi sunar; danışmanlık, eğitim ve satış sonrası teknik destekle tüm süreçte yanınızdadır."}},
+    {"@type":"Question","name":"Elimdeki başka marka yazıcıyla çalışır mısınız?","acceptedAnswer":{"@type":"Answer","text":"Evet. Hem reçine hem yazıcı tarafında güçlü bir teknik birikime sahip olduğumuz için çözümlerimiz marka bağımsızdır; mevcut cihazınızın parametrelerini optimize ederek aynı sonuca getirebiliriz."}}
+  ]
+}
+  </script>
+  <script src="script.js" defer></script>
+</body>
 </html>
